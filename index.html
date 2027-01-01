@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="AI WORLD PRO : découvre et ouvre des outils d'intelligence artificielle.">
+  <title>AI WORLD PRO</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="AI WORLD PRO accueil">
+        <span class="brand-mark">✦</span><span>AI WORLD <b>PRO</b></span>
+      </a>
+      <nav class="side-nav" aria-label="Navigation principale">
+        <button class="nav-item active" data-view="home">⌂ <span>Accueil</span></button>
+        <button class="nav-item" data-view="all">▦ <span>Toutes les IA</span></button>
+        <button class="nav-item" data-view="favorites">☆ <span>Mes favoris</span></button>
+      </nav>
+      <div class="side-note">
+        <strong>Mode gratuit</strong>
+        <p>Pas d'abonnement AI WORLD PRO. Certains fournisseurs peuvent proposer des options payantes.</p>
+      </div>
+      <p class="side-foot">AI WORLD PRO · Version 1.0</p>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+        <a class="brand mobile-brand" href="#"><span class="brand-mark">✦</span><span>AI WORLD <b>PRO</b></span></a>
+        <span class="free-pill">GRATUIT À UTILISER</span>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">TON ESPACE D'INTELLIGENCE ARTIFICIELLE</p>
+        <h1>Tout commence avec une idée.</h1>
+        <p class="hero-copy">Trouve un outil, ouvre son service officiel et crée quelque chose d'extraordinaire.</p>
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Rechercher une IA, une catégorie..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </section>
+
+      <section class="category-section">
+        <div class="section-heading"><div><p class="eyebrow">EXPLORER</p><h2>Que veux-tu faire ?</h2></div></div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card selected" data-category="Toutes"><span class="cat-icon cyan">✧</span><b>Toutes</b></button>
+          <button class="category-card" data-category="Chat"><span class="cat-icon blue">◉</span><b>Chat IA</b></button>
+          <button class="category-card" data-category="Images"><span class="cat-icon purple">▧</span><b>Images</b></button>
+          <button class="category-card" data-category="Vidéo"><span class="cat-icon green">▶</span><b>Vidéo</b></button>
+          <button class="category-card" data-category="Audio"><span class="cat-icon orange">♫</span><b>Audio</b></button>
+          <button class="category-card" data-category="Code"><span class="cat-icon pink">⌘</span><b>Code</b></button>
+          <button class="category-card" data-category="Recherche"><span class="cat-icon cyan">⌕</span><b>Recherche</b></button>
+        </div>
+      </section>
+
+      <section class="tools-section">
+        <div class="section-heading tools-heading">
+          <div><p class="eyebrow" id="listEyebrow">SÉLECTION AI WORLD PRO</p><h2 id="listTitle">Les IA à découvrir</h2></div>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+        <div class="tools-grid" id="toolsGrid"></div>
+        <div class="empty-state hidden" id="emptyState">
+          <span>⌕</span><h3>Aucun résultat</h3><p>Essaie un autre mot ou une autre catégorie.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p><b>AI WORLD PRO</b> · Un accès simple aux outils d'IA.</p>
+        <p class="disclaimer">* Les quotas, fonctionnalités gratuites et conditions changent selon les fournisseurs. AI WORLD PRO n'est pas affilié à ces services.</p>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
